@@ -1,0 +1,25 @@
+{
+  "description": "Example token list for dry-run screening — well-known Base mainnet tokens.",
+  "chain": "base",
+  "tokens": [
+    {
+      "address": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+      "symbol": "USDC",
+      "note": "Native USDC on Base — expected verdict: safe"
+    },
+    {
+      "address": "0x4200000000000000000000000000000000000006",
+      "symbol": "WETH",
+      "note": "Wrapped ETH on Base — expected verdict: safe"
+    },
+    {
+      "address": "0x0b3e328455c4059EEb9e3f84b5543F74E24e7E1b",
+      "symbol": "VIRTUAL",
+      "note": "Virtuals Protocol token — expected verdict: safe or risky depending on current liquidity"
+    }
+  ],
+  "usage": {
+    "ts": "node --experimental-strip-types ts/risk-aware-swap.ts --chain base --tokens 0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913,0x4200000000000000000000000000000000000006",
+    "py": "python py/risk_aware_swap.py --chain base --tokens 0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913,0x4200000000000000000000000000000000000006"
+  }
+}

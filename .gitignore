@@ -1,0 +1,9 @@
+node_modules/
+.env
+*.jsonl
+dist/
+__pycache__/
+*.pyc
+.venv/
+*.egg-info/
+.python-version

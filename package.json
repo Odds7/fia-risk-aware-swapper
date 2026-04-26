@@ -1,0 +1,39 @@
+{
+  "name": "@fia-signals/risk-aware-swapper",
+  "version": "0.1.0",
+  "description": "Pre-swap risk gate for autonomous trading agents on Base. Screens tokens via Fia Signals x402 before routing to a swap.",
+  "license": "MIT",
+  "type": "module",
+  "bin": {
+    "risk-aware-swap": "./ts/risk-aware-swap.ts"
+  },
+  "scripts": {
+    "dry-run": "node --experimental-strip-types ts/risk-aware-swap.ts --chain base --tokens 0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913,0x4200000000000000000000000000000000000006",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@x402/evm": "^2.10.0",
+    "@x402/fetch": "^2.10.0",
+    "viem": "^2.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "^5.4.0"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "keywords": [
+    "x402",
+    "base",
+    "usdc",
+    "defi",
+    "token-safety",
+    "pre-swap",
+    "autonomous-agent"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Odds7/fia-risk-aware-swapper"
+  }
+}
